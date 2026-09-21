@@ -1,0 +1,12 @@
+**/.venv/
+**/__pycache__/
+*.pyc
+.env
+backend/data/*.db
+backend/data/*.json
+backend/models/*.joblib
+data/raw/*
+!data/raw/.gitkeep
+experiments/results/
+.dart_tool/
+build/

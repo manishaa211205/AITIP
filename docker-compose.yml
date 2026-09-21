@@ -1,0 +1,15 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports: ["8000:8000"]
+    volumes: ["./backend/data:/app/data", "./backend/models:/app/models"]
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    ports: ["8501:8501"]
+    environment:
+      - AITIP_API=http://backend:8000
+    depends_on: [backend]

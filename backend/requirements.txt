@@ -1,0 +1,16 @@
+fastapi[standard]
+python-multipart
+pydantic-settings
+scikit-learn
+joblib
+pandas
+numpy
+networkx
+python-dotenv
+requests
+pefile
+opencv-python-headless
+Pillow
+pytest
+httpx
+shap
