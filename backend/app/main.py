@@ -5,7 +5,7 @@ from app.config import settings
 from app.api.routes import router
 
 app = FastAPI(
-    title="AITIP API",
+    title="AAITIP API",
     version="1.0.0",
     description="Adaptive AI Threat Intelligence Platform — research prototype",
 )
